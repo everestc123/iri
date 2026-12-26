@@ -8,4 +8,4 @@ This page is intended to serve as a repository for...
 
 **Roblox Group:** https://www.roblox.com/communities/511331554/SCPF-Site-Vigil
 
-> Check out the [Reading Guide](https://github.com/everestc123/ivi/blob/main/Reading%20Guide.md)
+> Check out the [Reading Guide](https://github.com/everestc123/ivi/blob/main/Reading%20Guide.md) and the [Wiki](https://github.com/everestc123/iri/wiki)
