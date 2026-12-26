@@ -1,5 +1,5 @@
 This page is intended to serve as a repository for...
-- ame Updates
+- Game Updates
 - Development Notes
 - Site Policies
 - Bug Reports.
